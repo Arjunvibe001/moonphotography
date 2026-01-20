@@ -1,0 +1,313 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Moonlight Photography | Kovilpatti</title>
+    <meta name="description" content="Get in touch with Moonlight Photography for your photography needs in Kovilpatti, Tamil Nadu.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="images/moon light white.png" alt="Moonlight Photography"  style="margin-top:17px;"  >
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="packages.html" class="nav-link">Packages</a></li>
+                <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                <li><a href="contact.html" class="nav-link magnetic-btn active">Contact Us</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <section class="page-header">
+        <div class="page-header-overlay"></div>
+        <div class="container">
+            <h1 class="page-title" data-aos="fade-down">Contact Us</h1>
+            <p class="page-breadcrumb" data-aos="fade-up" data-aos-delay="200">
+                <a href="index.html">Home</a> <span>/</span> Contact
+            </p>
+        </div>
+    </section>
+
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info" data-aos="fade-right">
+                    <h2>Get in Touch</h2>
+                    <p>We'd love to hear from you! Whether you have questions about our services, want to book a session, or just want to say hello, feel free to reach out.</p>
+
+                    <div class="contact-info-items">
+                        <div class="contact-info-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h3>Our Location</h3>
+                                <p>Kovilpatti<br>Tamil Nadu, India</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-info-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h3>Phone Number</h3>
+                                <p>+91 7708902334<br>+91 9384907352</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-info-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h3>Email Address</h3>
+                                <p>info@moonlightphoto.com</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-info-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h3>Working Hours</h3>
+                                <p>Monday - Sunday<br>9:00 AM - 8:00 PM</p>
+                            </div>
+                        </div>
+                    </div>
+
+                     <!-- <div class="social-links-contact"> 
+                        <h3>Follow Us</h3>
+                        <div class="social-icons-contact">
+                            <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+                            <a href="#" class="social-icon"><i class="fab fa-whatsapp"></i></a>
+                        </div>
+                    <!-- </div> -->
+                </div>
+
+                <div class="contact-form-wrapper" data-aos="fade-left">
+                    
+
+                    <form class="contact-form" id="contactForm" action="https://formsubmit.co/info@moonlightphoto.com" method="POST">
+
+                        <h2>Send Us a Message</h2>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="text" id="firstName" name="firstName" required>
+                                <label for="firstName">First Name *</label>
+                                <span class="input-border"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <input type="text" id="lastName" name="lastName" required>
+                                <label for="lastName">Last Name *</label>
+                                <span class="input-border"></span>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="email" id="email" name="email" required>
+                                <label for="email">Email Address *</label>
+                                <span class="input-border"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <input type="tel" id="phone" name="phone" required>
+                                <label for="phone">Phone Number *</label>
+                                <span class="input-border"></span>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <select id="service" name="service" required>
+                                <option value="">Select Service *</option>
+                                <option value="wedding">Wedding Photography</option>
+                                <option value="babyshower">Baby Shower</option>
+                                <option value="birthday">Birthday Party</option>
+                                <option value="college">College Event</option>
+                                <option value="puberty">Puberty Function</option>
+                                <option value="housewarming">Housewarming</option>
+                                <option value="other">Other</option>
+                            </select>
+                            <span class="input-border"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <input type="date" id="eventDate" name="eventDate" required>
+                            <label for="eventDate" class="date-label">Event Date *</label>
+                            <span class="input-border"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                            <label for="message">Your Message *</label>
+                            <span class="input-border"></span>
+                        </div>
+
+                        <button type="submit" class="liquid-btn primary-btn submit-btn">
+                            <span>Send Message</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+
+                        <div class="form-message" id="formMessage"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="map-section">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Visit Our Studio</h2>
+            <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">
+                We're located in the heart of Kovilpatti
+            </p>
+
+            <div class="map-container" data-aos="zoom-in" data-aos-delay="200">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d126156.17916131054!2d77.77634585820312!3d9.171004599999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b06cf4b1e4e4e4b%3A0x4f2b3a1e0e0e0e0e!2sKovilpatti%2C%20Tamil%20Nadu!5e0!3m2!1sen!2sin!4v1234567890123"
+                    width="100%"
+                    height="450"
+                    style="border:0;"
+                    allowfullscreen=""
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+     <section class="quick-contact"> 
+        <div class="container">
+            <div class="quick-contact-grid">
+                <div class="quick-contact-card" data-aos="flip-left" data-aos-delay="100">
+                    <div class="quick-icon">
+                        <i class="fas fa-phone-alt"></i>
+                    </div>
+                    <h3>Call Us Now</h3>
+                    <p>Speak with our team directly</p>
+                    <a href="tel:+7708902334" class="quick-link">+91 7708902334</a>
+                </div>
+
+                <div class="quick-contact-card" data-aos="flip-left" data-aos-delay="200">
+                    <div class="quick-icon">
+                        <i class="fab fa-whatsapp"></i>
+                    </div>
+                    <h3>WhatsApp</h3>
+                    <p>Quick response via WhatsApp</p>
+                    <a href="https://wa.me/9384907352" class="quick-link" target="_blank">Chat Now</a>
+                </div>
+
+                <div class="quick-contact-card" data-aos="flip-left" data-aos-delay="300">
+                    <div class="quick-icon">
+                        <i class="fas fa-envelope-open"></i>
+                    </div>
+                    <h3>Email Us</h3>
+                    <p>Send us your requirements</p>
+                    <a href="mailto:info@moonlightphoto.com" class="quick-link">Send Email</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col" data-aos="fade-up" data-aos-delay="100">
+                   <div class="footer-logo" style="margin-left: 50px;">
+                        <img src="images/cameraman-removebg-preview.png" alt="Moonlight Photography"  width="60px" ,height="100px";  >
+                    </div>
+                    <p style="padding: 5px;">Capturing life's most beautiful moments with artistic vision and professional excellence.</p>
+                    <div class="social-links">
+                        <!-- <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a> -->
+                        <a href="https://www.instagram.com/moon_light_.photography?igsh=cmZjZ3RjNmF1enBn " class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <!-- <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a> -->
+                        <a href="https://m.youtube.com/@MoonlightPhotography-i4h?fbclid=PAT01DUANbCsZleHRuA2FlbQIxMAABp_syiHGw_59UOZt5z9ttNnK0dVuYrL19REI8rscLhvlrpmt0jMZ6QjuSYnN2_aem_CbUg6KEqXCgjlQ02yyz_Tw " class="social-icon"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-col" data-aos="fade-up" data-aos-delay="200" style="margin-left: 80px;">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="packages.html">Packages</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col" data-aos="fade-up" data-aos-delay="300">
+                    <h3 >Services</h3>
+                    <ul>
+                        <li><a href="services.html">Wedding Photography</a></li>
+                        <li><a href="services.html">Baby Showers</a></li>
+                        <li><a href="services.html">Birthdays</a></li>
+                        <li><a href="services.html">College Events</a></li>
+                        <li><a href="services.html">Puberty Functions</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col" data-aos="fade-up" data-aos-delay="400">
+                    <h3>Contact Info</h3>
+                    <ul class="contact-info">
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Kovilpatti, Tamil Nadu, India</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone"></i>
+                            <span>+91 9384907352</span>
+                            <span>+91 7708902334</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <span>info@moonlightphoto.com</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-clock"></i>
+                            <span>Mon - Sun: 9:00 AM - 8:00 PM</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+<p>
+    &copy; 2025 Moonlight Photography. All rights are reserved<br>
+</p>
+
+            </div>
+    </footer>
+    
+
+
+    <button class="scroll-to-top" id="scrollToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>

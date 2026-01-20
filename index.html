@@ -1,0 +1,494 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home page - Moonlight Photography | Kovilpatti</title>
+    <meta name="description" content="Professional photography services including weddings, baby showers, birthdays, college events, and more in Kovilpatti.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+</head>
+
+<body>
+
+
+
+<!-- Fullscreen Flash Intro -->
+
+
+<div id="flash-intro">
+  <div class="flash-bg"></div>
+
+  <div class="flash-content">
+    <img src="images/gem2.png" alt="Moonlight Photography Logo" class="flash-logo">
+    <h3>"ஒவ்வொரு படமும் ஒரு கதை, ஒவ்வொரு கதையும் ஒரு வாழ்வு."</h3>
+  </div>
+
+  <audio id="camera-sound" src="https://actions.google.com/sounds/v1/camera/camera_shutter_click.ogg" preload="auto"></audio>
+</div>
+
+
+
+
+<!-- Flash Intro 
+<div id="flash-intro">
+  <div class="flash-bg"></div>
+  <img src="images/gemini.png" alt="Moonlight Photography Logo" class="flash-logo">
+  <audio id="camera-sound" src="https://actions.google.com/sounds/v1/camera/camera_shutter_click.ogg" preload="auto"></audio>
+</div>-->
+
+
+
+
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="images/moon light white.png" alt="Moonlight Photography">
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link active">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="packages.html" class="nav-link">Packages</a></li>
+                <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                <li><a href="contact.html" class="nav-link magnetic-btn">Contact Us</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title" data-aos="fade-down" data-aos-duration="1000">
+                <span class="text-gradient">Moonlight</span> Photography
+            </h1>
+            <p class="hero-subtitle" data-aos="fade-up" data-aos-delay="200" data-aos-duration="1000">
+                Capturing Life's Most Beautiful Moments
+            </p>
+            <p class="hero-location" data-aos="fade-up" data-aos-delay="400" data-aos-duration="1000">
+                <i class="fas fa-map-marker-alt"></i> Kovilpatti, Tamil Nadu, India
+            </p>
+            <div class="hero-buttons" data-aos="zoom-in" data-aos-delay="600">
+                <a href="packages.html" class="liquid-btn primary-btn">
+                    <span>View Packages</span>
+                </a>
+                <a href="gallery.html" class="liquid-btn secondary-btn">
+                    <span>Our Work</span>
+                </a>
+            </div>
+        </div>
+        <div class="scroll-indicator" data-aos="fade-up" data-aos-delay="1000">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <p>Scroll Down</p>
+        </div>
+    </section>
+
+    <section class="services-preview" id="services">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Our Specializations</h2>
+            <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">
+                Professional photography services tailored to your special moments
+            </p>
+
+            <div class="services-grid">
+                <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-icon rotating-icon">
+                        <i class="fas fa-ring"></i>
+                    </div>
+                    <h3>Wedding Photography</h3>
+                    <p>Capturing the magic of your special day with timeless elegance and artistic vision.</p>
+                    <a href="services.html#wedding" class="card-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-icon rotating-icon">
+                        <i class="fas fa-baby"></i>
+                    </div>
+                    <h3>Baby Showers</h3>
+                    <p>Sweet memories of the celebration before your little one arrives.</p>
+                    <a href="services.html#babyshower" class="card-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="service-icon rotating-icon">
+                        <i class="fas fa-birthday-cake"></i>
+                    </div>
+                    <h3>Birthday Celebrations</h3>
+                    <p>Joyful moments frozen in time for birthdays of all ages.</p>
+                    <a href="services.html#birthday" class="card-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-icon rotating-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>College Events</h3>
+                    <p>Dynamic coverage of campus celebrations and milestone moments.</p>
+                    <a href="services.html#college" class="card-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-icon rotating-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Puberty Functions</h3>
+                    <p>Traditional ceremonies captured with cultural sensitivity and beauty.</p>
+                    <a href="services.html#puberty" class="card-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="service-icon rotating-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3>Housewarming</h3>
+                    <p>New beginnings documented with warmth and attention to detail.</p>
+                    <a href="services.html#housewarming" class="card-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item" data-aos="flip-left" data-aos-delay="100">
+                    <div class="stat-number" data-count="500">0</div>
+                    <p class="stat-label">Happy Clients</p>
+                </div>
+                <div class="stat-item" data-aos="flip-left" data-aos-delay="200">
+                    <div class="stat-number" data-count="1200">0</div>
+                    <p class="stat-label">Events Covered</p>
+                </div>
+                <div class="stat-item" data-aos="flip-left" data-aos-delay="300">
+                    <div class="stat-number" data-count="8">0</div>
+                    <p class="stat-label">Years Experience</p>
+                </div>
+                <div class="stat-item" data-aos="flip-left" data-aos-delay="400">
+                    <div class="stat-number" data-count="50000">0</div>
+                    <p class="stat-label">Photos Captured</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="featured-gallery">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Featured Work</h2>
+            <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">
+                A glimpse into our portfolio of beautiful memories
+            </p>
+
+            <div class="gallery-grid">
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="images\wedding\wedding1.png" alt="Wedding Photography">
+                    <div class="gallery-overlay">
+                        <h3>Wedding Celebrations</h3>
+                        <p>Timeless Love Stories</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="images/babyshower/SFF_4010.JPG" alt="Baby Shower">
+                    <div class="gallery-overlay">
+                        <h3>Baby Showers</h3>
+                        <p>Sweet Beginnings</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="300">
+                    <img src="images\birthday\birthday1.jpg" alt="Birthday Party">
+                    <div class="gallery-overlay">
+                        <h3>Birthday Parties</h3>
+                        <p>Joyful Moments</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="images/college/gang.jpg" alt="College Events">
+                    <div class="gallery-overlay">
+                        <h3>College Events</h3>
+                        <p>Campus Memories</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="images/college/girls.jpg" alt="Traditional Function">
+                    <div class="gallery-overlay">
+                        <h3>Cultural Events</h3>
+                        <p>Heritage & Tradition</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="300">
+                    <img src="images/housewarming/hw1.png" alt="Housewarming">
+                    <div class="gallery-overlay">
+                        <h3>Housewarming</h3>
+                        <p>New Beginnings</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center" data-aos="fade-up" data-aos-delay="400">
+                <a href="gallery.html" class="liquid-btn primary-btn">
+                    <span>View Full Gallery</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Client Stories</h2>
+            <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">
+                What our clients say about us
+            </p>
+
+            <div class="testimonials-slider">
+                <div class="testimonial-card active" data-aos="fade-right">
+                    <div class="quote-icon">
+                        <i class="fas fa-quote-left"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "Moonlight Photography made our wedding day unforgettable! Every moment was captured beautifully. The team was professional and creative. Highly recommended!"
+                    </p>
+                    <div class="testimonial-author">
+                        <h4>Priya & Arun</h4>
+                        <p>Wedding - Kovilpatti</p>
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card" data-aos="fade-right">
+                    <div class="quote-icon">
+                        <i class="fas fa-quote-left"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "They captured our baby shower perfectly! The photos are stunning and the attention to detail was amazing. Thank you for preserving these precious memories."
+                    </p>
+                    <div class="testimonial-author">
+                        <h4>Lakshmi Krishnan</h4>
+                        <p>Baby Shower - Tuticorin</p>
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card" data-aos="fade-right">
+                    <div class="quote-icon">
+                        <i class="fas fa-quote-left"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "Outstanding service for our college cultural fest! The team captured every performance and moment brilliantly. Very professional and delivered on time."
+                    </p>
+                    <div class="testimonial-author">
+                        <h4>Vijay Kumar</h4>
+                        <p>College Event - Kovilpatti</p>
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="slider-controls">
+                <button class="slider-btn prev-btn" id="prevTestimonial">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <div class="slider-dots" id="testimonialDots"></div>
+                <button class="slider-btn next-btn" id="nextTestimonial">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content" data-aos="zoom-in">
+                <h2>Ready to Capture Your Special Moments?</h2>
+                <p>Let's create beautiful memories together that you'll cherish forever</p>
+                <div class="cta-buttons">
+                    <a href="contact.html" class="liquid-btn primary-btn">
+                        <span>Book Now</span>
+                    </a>
+                    <a href="tel:+91 9384907352" class="liquid-btn secondary-btn">
+                        <span><i class="fas fa-phone"></i> Call Us</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col" data-aos="fade-up" data-aos-delay="100">
+                   <div class="footer-logo" style="margin-left: 50px;">
+                        <img src="images/cameraman-removebg-preview.png" alt="Moonlight Photography"  width="60px" ,height="100px";  >
+                    </div>
+                    <p style="padding: 5px;">Capturing life's most beautiful moments with artistic vision and professional excellence.</p>
+                    <div class="social-links">
+                        <!-- <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a> -->
+                        <a href="https://www.instagram.com/moon_light_.photography?igsh=cmZjZ3RjNmF1enBn " class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <!-- <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a> -->
+                        <a href="https://m.youtube.com/@MoonlightPhotography-i4h?fbclid=PAT01DUANbCsZleHRuA2FlbQIxMAABp_syiHGw_59UOZt5z9ttNnK0dVuYrL19REI8rscLhvlrpmt0jMZ6QjuSYnN2_aem_CbUg6KEqXCgjlQ02yyz_Tw " class="social-icon"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-col" data-aos="fade-up" data-aos-delay="200" style="margin-left: 80px;">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="packages.html">Packages</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col" data-aos="fade-up" data-aos-delay="300">
+                    <h3 >Services</h3>
+                    <ul>
+                        <li><a href="services.html">Wedding Photography</a></li>
+                        <li><a href="services.html">Baby Showers</a></li>
+                        <li><a href="services.html">Birthdays</a></li>
+                        <li><a href="services.html">College Events</a></li>
+                        <li><a href="services.html">Puberty Functions</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col" data-aos="fade-up" data-aos-delay="400">
+                    <h3>Contact Info</h3>
+                    <ul class="contact-info">
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Kovilpatti, Tamil Nadu, India</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone"></i>
+                            <span>+91 9384907352</span>
+                            <span>+91 7708902334</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <span>info@moonlightphoto.com</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-clock"></i>
+                            <span>Mon - Sun: 9:00 AM - 8:00 PM</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+<p>
+    &copy; 2025 Moonlight Photography. All rights are reserved<br>
+</p>
+
+            </div>
+    </footer>
+    
+
+
+    <button class="scroll-to-top" id="scrollToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+    
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="main.js"></script>
+
+
+<!-- <script>
+window.addEventListener("load", () => {
+  const flash = document.getElementById("flash-intro");
+  const logo = flash.querySelector(".flash-logo");
+  const bg = flash.querySelector(".flash-bg");
+  const sound = document.getElementById("camera-sound");
+
+  // Step 1: Trigger the flash animation
+  setTimeout(() => {
+    bg.style.animation = "screenFlash 1s ease-in-out forwards";
+    logo.style.animation = "flashLogo 1.2s ease-in-out forwards";
+    
+    try {
+      sound.volume = 0.4;
+      sound.play();
+    } catch (err) {
+      console.warn("Camera sound blocked by browser autoplay policy");
+    }
+  }, 200);
+
+  // Step 2: Fade out the entire intro after 2 seconds
+  setTimeout(() => {
+    flash.style.animation = "fadeOut 1.2s ease forwards";
+  }, 1800);
+
+  // Step 3: Remove it completely from DOM
+  setTimeout(() => {
+    flash.remove();
+  }, 3000);
+});
+</script>
+ -->
+
+
+ <script>
+window.addEventListener("load", () => {
+  const flash = document.getElementById("flash-intro");
+  const logo = flash.querySelector(".flash-logo");
+  const bg = flash.querySelector(".flash-bg");
+  const sound = document.getElementById("camera-sound");
+
+  // Step 1: Trigger flash + logo animation
+  setTimeout(() => {
+    bg.style.animation = "screenFlash 0.8s ease-in-out forwards";
+    logo.style.animation = "flashLogo 1s ease-in-out forwards";
+    try {
+      sound.volume = 0.4;
+      sound.play();
+    } catch {
+      console.warn("Autoplay sound blocked");
+    }
+  }, 200);
+
+  // Step 2: Fade out the flash screen after a bit
+  setTimeout(() => {
+    flash.style.animation = "fadeOut 1.2s ease forwards";
+  }, 2000);
+
+  // Step 3: Remove from DOM completely
+  setTimeout(() => {
+    flash.remove();
+  }, 3300);
+});
+</script>
+
+
+
+</body>
+</html>

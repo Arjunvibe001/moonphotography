@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - Moonlight Photography | Kovilpatti</title>
+    <meta name="description" content="Browse our portfolio of stunning wedding and event photography from Kovilpatti, Tamil Nadu.">
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="images/moon light white.png" alt="Moonlight Photography"    style="margin-top:5px;"   >
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="packages.html" class="nav-link">Packages</a></li>
+                <li><a href="gallery.html" class="nav-link active">Gallery</a></li>
+                <li><a href="contact.html" class="nav-link magnetic-btn">Contact Us</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <section class="page-header">
+        <div class="page-header-overlay"></div>
+        <div class="container">
+            <h1 class="page-title" data-aos="fade-down">Our Portfolio</h1>
+            <p class="page-breadcrumb" data-aos="fade-up" data-aos-delay="200">
+                <a href="index.html">Home</a> <span>/</span> Gallery
+            </p>
+        </div>
+    </section>
+
+    <!-- <section class="gallery-filter-section"> 
+        <div class="container">
+            <div class="filter-buttons" data-aos="fade-up">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="wedding">Weddings</button>
+                <button class="filter-btn" data-filter="babyshower">Baby Showers</button>
+                <button class="filter-btn" data-filter="birthday">Birthdays</button>
+                <button class="filter-btn" data-filter="college">College Events</button>
+                <button class="filter-btn" data-filter="traditional">Traditional</button>
+            </div>
+        </div>
+    </section>-->
+
+    <section class="full-gallery">
+        <div class="container">
+            <div class="masonry-gallery">
+                <div class="gallery-item-full" data-category="wedding" data-aos="fade-up" data-aos-delay="100">
+                    <img src="images/two.png" alt="Wedding Photography 1">
+                    <div class="gallery-overlay-full">
+                        <h3>Traditional Wedding</h3>
+                        <p>Made in Heaven</p>
+                        <button class="view-btn" data-img="images\wedding\wed2.jpeg">
+                            <i class="fas fa-search-plus"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- <div class="gallery-item-full" data-category="wedding" data-aos="fade-up" data-aos-delay="200"> 
+                    <img src="https://images.pexels.com/photos/1043902/pexels-photo-1043902.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Wedding Photography 2">
+                    <div class="gallery-overlay-full">
+                        <h3>Couple Portrait</h3>
+                        <p>Wedding Day</p>
+                        <button class="view-btn" data-img="https://images.pexels.com/photos/1043902/pexels-photo-1043902.jpeg?auto=compress&cs=tinysrgb&w=800">
+                            <i class="fas fa-search-plus"></i>
+                        </button>
+                    </div>
+                </div>-->
+
+                <div class="gallery-item-full" data-category="babyshower" data-aos="fade-up" data-aos-delay="300">
+                    <img src="images/babyshower/IMG_4250.JPG" alt="Baby Shower 1">
+                    <div class="gallery-overlay-full">
+                        <h3>Baby Shower Celebration</h3>
+                        <p>Maternity Photography</p>
+                        <button class="view-btn" data-img="images\babyshower\IMG_4252.JPG">
+                            <i class="fas fa-search-plus"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="gallery-item-full" data-category="wedding" data-aos="fade-up" data-aos-delay="100">
+                    <img src="images/wedding/wed1.jpeg" alt="Wedding Photography 3">
+                    <div class="gallery-overlay-full">
+                        <h3>Wedding Ceremony</h3>
+                        <p>Sacred Moments</p>
+                        <button class="view-btn" data-img="images\wedding\wed1.jpeg">
+                            <i class="fas fa-search-plus"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="gallery-item-full" data-category="birthday" data-aos="fade-up" data-aos-delay="200">
+                    <img src="images/image3.jpg" alt="Birthday Party">
+                    <div class="gallery-overlay-full">
+                        <h3>Birthday Celebration</h3>
+                        <p>Joyful Moments</p>
+                         <button class="view-btn" data-img="images\birthday\birthday-celebration-photography-services.jpg "> 
+                            <i class="fas fa-search-plus"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="gallery-item-full" data-category="college" data-aos="fade-up" data-aos-delay="300">
+                    <img src="images/college/0C3A0224.jpg" alt="College Event">
+                    <div class="gallery-overlay-full">
+                        <h3>College Cultural Fest</h3>
+                        <p>Campus Celebration</p>
+                        <button class="view-btn" data-img="images\college\0C3A1419.jpg">
+                            <i class="fas fa-search-plus"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- <div class="gallery-item-full" data-category="traditional" data-aos="fade-up" data-aos-delay="100"> 
+                    <img src="https://images.pexels.com/photos/2062324/pexels-photo-2062324.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Traditional Function">
+                    <div class="gallery-overlay-full">
+                        <h3>Traditional Ceremony</h3>
+                        <p>Cultural Heritage</p>
+                        <button class="view-btn" data-img="https://images.pexels.com/photos/2062324/pexels-photo-2062324.jpeg?auto=compress&cs=tinysrgb&w=800">
+                            <i class="fas fa-search-plus"></i>
+                        </button>
+                    </div>
+                </div>-->
+
+                <!-- <div class="gallery-item-full" data-category="wedding" data-aos="fade-up" data-aos-delay="200"> 
+                    <img src="https://images.pexels.com/photos/2253870/pexels-photo-2253870.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Wedding Photography 4">
+                    <div class="gallery-overlay-full">
+                        <h3>Bridal Portrait</h3>
+                        <p>Elegant Beauty</p>
+                        <button class="view-btn" data-img="https://images.pexels.com/photos/2253870/pexels-photo-2253870.jpeg?auto=compress&cs=tinysrgb&w=800">
+                            <i class="fas fa-search-plus"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="gallery-item-full" data-category="babyshower" data-aos="fade-up" data-aos-delay="300">
+                    <img src="https://images.pexels.com/photos/3737376/pexels-photo-3737376.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Baby Shower 2">
+                    <div class="gallery-overlay-full">
+                        <h3>Expecting Parents</h3>
+                        <p>Beautiful Moments</p>
+                        <button class="view-btn" data-img="https://images.pexels.com/photos/3737376/pexels-photo-3737376.jpeg?auto=compress&cs=tinysrgb&w=800">
+                            <i class="fas fa-search-plus"></i>
+                        </button>
+                    </div>
+                </div>-->
+
+                <div class="gallery-item-full" data-category="traditional" data-aos="fade-up" data-aos-delay="100">
+                    <img src="images/housewarming/MSK_6904.JPG" alt="Housewarming">
+                    <div class="gallery-overlay-full">
+                        <h3>Housewarming Ceremony</h3>
+                        <p>New Beginnings</p>
+                        <button class="view-btn" data-img="images\housewarming\MSK_7038.JPG">
+                            <i class="fas fa-search-plus"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- <div class="gallery-item-full" data-category="college" data-aos="fade-up" data-aos-delay="200"> 
+                    <img src="https://images.pexels.com/photos/1454360/pexels-photo-1454360.jpeg?auto=compress&cs=tinysrgb&w=800" alt="College Event 2">
+                    <div class="gallery-overlay-full">
+                        <h3>Graduation Day</h3>
+                        <p>Achievement Moments</p>
+                        <button class="view-btn" data-img="https://images.pexels.com/photos/1454360/pexels-photo-1454360.jpeg?auto=compress&cs=tinysrgb&w=800">
+                            <i class="fas fa-search-plus"></i>
+                        </button>
+                    </div>
+                </div>-->
+
+                <!-- <div class="gallery-item-full" data-category="birthday" data-aos="fade-up" data-aos-delay="300">
+                    <img src="https://images.pexels.com/photos/1857157/pexels-photo-1857157.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Kids Birthday">
+                    <div class="gallery-overlay-full">
+                        <h3>Kids Birthday Party</h3>
+                        <p>Childhood Joy</p>
+                        <button class="view-btn" data-img="https://images.pexels.com/photos/1857157/pexels-photo-1857157.jpeg?auto=compress&cs=tinysrgb&w=800">
+                            <i class="fas fa-search-plus"></i>
+                        </button>
+                    </div>
+                </div> 
+
+                <div class="gallery-item-full" data-category="wedding" data-aos="fade-up" data-aos-delay="100">
+                    <img src="https://images.pexels.com/photos/2959192/pexels-photo-2959192.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Wedding Photography 5">
+                    <div class="gallery-overlay-full">
+                        <h3>Wedding Details</h3>
+                        <p>Perfect Moments</p>
+                        <button class="view-btn" data-img="https://images.pexels.com/photos/2959192/pexels-photo-2959192.jpeg?auto=compress&cs=tinysrgb&w=800">
+                            <i class="fas fa-search-plus"></i>
+                        </button>
+                    </div>
+                </div>-->
+
+                <div class="gallery-item-full" data-category="traditional" data-aos="fade-up" data-aos-delay="200">
+                    <img src="images/maternity/MLPY7155.JPG" alt="Traditional Event">
+                    <div class="gallery-overlay-full">
+                        <h3>Maternity Shoot</h3>
+                        <p>Bump is a big reminder </p>
+                        <button class="view-btn" data-img="images\maternity\MLPY7184.JPG">
+                            <i class="fas fa-search-plus"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="gallery-item-full" data-category="wedding" data-aos="fade-up" data-aos-delay="300">
+                    <img src="images/puberty/122A2797.JPG" alt="Wedding Photography 6">
+                    <div class="gallery-overlay-full">
+                        <h3>Puberty Celebration</h3>
+                        <p>Cherish Moments</p>
+                        <button class="view-btn" data-img="images\puberty\122A2781.JPG">
+                            <i class="fas fa-search-plus"></i>
+                        </button>
+                    </div>
+                </div>
+
+
+
+
+                <div class="gallery-item-full" data-category="wedding" data-aos="fade-up" data-aos-delay="300">
+                    <img src="images/generall/about-image1.jpg" alt="Wedding Photography 6">
+                    
+                </div>
+
+
+                <div class="gallery-item-full" data-category="wedding" data-aos="fade-up" data-aos-delay="300">
+                    <img src="images/generall/gallery-image13.jpg" alt="Wedding Photography 6">
+                    
+                </div>
+
+
+
+                <div class="gallery-item-full" data-category="wedding" data-aos="fade-up" data-aos-delay="300">
+                    <img src="images/generall/gallery-image4.jpg" alt="Wedding Photography 6">
+                    
+                </div>
+
+
+
+                <div class="gallery-item-full" data-category="wedding" data-aos="fade-up" data-aos-delay="300">
+                    <img src="images/generall/gallery-image7.jpg" alt="Wedding Photography 6">
+                    
+                </div>
+
+
+            </div>
+        </div>
+    </section>
+
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="closeLightbox">
+            <i class="fas fa-times"></i>
+        </button>
+        <button class="lightbox-nav prev" id="prevImage">
+            <i class="fas fa-chevron-left"></i>
+        </button>
+        <button class="lightbox-nav next" id="nextImage">
+            <i class="fas fa-chevron-right"></i>
+        </button>
+        <img src="" alt="Gallery Image" id="lightboxImage">
+    </div>
+
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content" data-aos="zoom-in">
+                <h2>Love What You See?</h2>
+                <p>Let's create beautiful memories together for your special occasion</p>
+                <div class="cta-buttons">
+                    <a href="contact.html" class="liquid-btn primary-btn">
+                        <span>Book Now</span>
+                    </a>
+                    <a href="packages.html" class="liquid-btn secondary-btn">
+                        <span>View Packages</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col" data-aos="fade-up" data-aos-delay="100">
+                    <div class="footer-logo">
+                        <img src="public/images/moon light white.png" alt="Moonlight Photography">
+                    </div>
+                    <p>Capturing life's most beautiful moments with artistic vision and professional excellence.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-col" data-aos="fade-up" data-aos-delay="200">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="packages.html">Packages</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col" data-aos="fade-up" data-aos-delay="300">
+                    <h3>Services</h3>
+                    <ul>
+                        <li><a href="services.html#wedding">Wedding Photography</a></li>
+                        <li><a href="services.html#babyshower">Baby Showers</a></li>
+                        <li><a href="services.html#birthday">Birthdays</a></li>
+                        <li><a href="services.html#college">College Events</a></li>
+                        <li><a href="services.html#puberty">Puberty Functions</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col" data-aos="fade-up" data-aos-delay="400">
+                    <h3>Contact Info</h3>
+                    <ul class="contact-info">
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Kovilpatti, Tamil Nadu, India</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone"></i>
+                            <span>+91 98765 43210</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <span>info@moonlightphoto.com</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-clock"></i>
+                            <span>Mon - Sun: 9:00 AM - 8:00 PM</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 Moonlight Photography. All rights reserved.</p>
+            </div>
+        </div>
+    </footer> -->
+
+
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col" data-aos="fade-up" data-aos-delay="100">
+                   <div class="footer-logo" style="margin-left: 50px;">
+                        <img src="images/cameraman-removebg-preview.png" alt="Moonlight Photography"  width="60px" ,height="100px";  >
+                    </div>
+                    <p style="padding: 5px;">Capturing life's most beautiful moments with artistic vision and professional excellence.</p>
+                    <div class="social-links">
+                        <!-- <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a> -->
+                        <a href="https://www.instagram.com/moon_light_.photography?igsh=cmZjZ3RjNmF1enBn " class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <!-- <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a> -->
+                        <a href="https://m.youtube.com/@MoonlightPhotography-i4h?fbclid=PAT01DUANbCsZleHRuA2FlbQIxMAABp_syiHGw_59UOZt5z9ttNnK0dVuYrL19REI8rscLhvlrpmt0jMZ6QjuSYnN2_aem_CbUg6KEqXCgjlQ02yyz_Tw " class="social-icon"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-col" data-aos="fade-up" data-aos-delay="200" style="margin-left: 80px;">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="packages.html">Packages</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col" data-aos="fade-up" data-aos-delay="300">
+                    <h3 >Services</h3>
+                    <ul>
+                        <li><a href="services.html">Wedding Photography</a></li>
+                        <li><a href="services.html">Baby Showers</a></li>
+                        <li><a href="services.html">Birthdays</a></li>
+                        <li><a href="services.html">College Events</a></li>
+                        <li><a href="services.html">Puberty Functions</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col" data-aos="fade-up" data-aos-delay="400">
+                    <h3>Contact Info</h3>
+                    <ul class="contact-info">
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Kovilpatti, Tamil Nadu, India</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone"></i>
+                            <span>+91 9384907352</span>
+                            <span>+91 7708902334</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <span>info@moonlightphoto.com</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-clock"></i>
+                            <span>Mon - Sun: 9:00 AM - 8:00 PM</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+<p>
+    &copy; 2025 Moonlight Photography. All rights are reserved<br>
+</p>
+
+            </div>
+    </footer>
+    
+
+
+
+    <button class="scroll-to-top" id="scrollToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
